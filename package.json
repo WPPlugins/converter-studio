@@ -1,0 +1,23 @@
+{
+  "name": "converter-studio-wordpress",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Build tools for the Converter Studio WordPress plugin's browser engine",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "zip": "node tools/build.mjs && node tools/zip.mjs"
+  },
+  "dependencies": {
+    "@jsquash/avif": "2.1.1",
+    "@jsquash/jpeg": "1.6.0",
+    "@jsquash/oxipng": "2.3.0",
+    "@jsquash/webp": "1.5.0",
+    "mediabunny": "1.66.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.3"
+  }
+}

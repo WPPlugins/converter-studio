@@ -1,0 +1,246 @@
+/* Converter Studio admin: WordPress admin colours and spacing, nothing of its own beyond layout. */
+
+.cvs-wrap .nav-tab-wrapper {
+  margin-bottom: 16px;
+}
+
+.cvs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.cvs-card {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+  padding: 4px 20px 16px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.cvs-card-wide {
+  margin-bottom: 16px;
+}
+
+.cvs-card h2 {
+  font-size: 1.15em;
+}
+
+.cvs-muted {
+  color: #646970;
+}
+
+.cvs-error,
+.cvs-link-danger {
+  color: #b32d2e;
+}
+
+.cvs-big {
+  font-size: 1.4em;
+  font-weight: 600;
+  margin: 0.5em 0;
+}
+
+.cvs-list {
+  list-style: disc;
+  margin-left: 1.5em;
+}
+
+.cvs-actions .button,
+.cvs-row-actions .button {
+  margin-right: 8px;
+}
+
+.cvs-section {
+  margin-top: 24px;
+}
+
+.cvs-table td {
+  vertical-align: middle;
+}
+
+.cvs-col-thumb {
+  width: 48px;
+}
+
+.cvs-col-thumb img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  display: block;
+}
+
+.cvs-pro {
+  border-left: 4px solid #2271b1;
+}
+
+/* Engine choice: each option with a short line, its reason when it cannot work here, pros and cons. */
+.cvs-engine-list {
+  margin: 0 0 8px;
+}
+
+.cvs-engine {
+  margin: 0 0 10px;
+}
+
+.cvs-engine > span {
+  display: block;
+  margin-left: 24px;
+}
+
+.cvs-engine p {
+  margin: 2px 0 0 24px;
+}
+
+.cvs-engine-off label,
+.cvs-engine-off > span {
+  opacity: 0.6;
+}
+
+.cvs-pros-cons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 4px 16px;
+  margin: 4px 0 0 24px;
+}
+
+.cvs-pros-cons span {
+  font-weight: 600;
+}
+
+.cvs-pros-cons ul {
+  list-style: disc;
+  margin: 2px 0 0 1.5em;
+}
+
+.cvs-engine-help summary {
+  cursor: pointer;
+  color: #2271b1;
+}
+
+.cvs-engine-help h3 {
+  font-size: 1em;
+  margin: 12px 0 0;
+}
+
+.cvs-engine-help .cvs-pros-cons {
+  margin-left: 0;
+}
+
+.cvs-desktop {
+  border-top: 1px solid #dcdcde;
+  margin-top: 12px;
+}
+
+.cvs-desktop-row {
+  margin-left: 4px;
+}
+
+.cvs-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 200000;
+  width: 380px;
+  max-width: calc(100vw - 32px);
+  background: #fff;
+  border: 1px solid #2271b1;
+  border-left: 6px solid #2271b1;
+  border-radius: 2px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  padding: 12px 16px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.cvs-panel-spinner {
+  float: none;
+  margin: -3px 6px 0 0;
+  vertical-align: middle;
+}
+
+.cvs-panel-bar {
+  display: block;
+  height: 6px;
+  margin-top: 6px;
+  background: #dcdcde;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.cvs-panel-bar span {
+  display: block;
+  height: 100%;
+  background: #2271b1;
+  transition: width 0.3s ease;
+}
+
+/* A file converted before it uploads, in Media → Add New's own list. */
+.media-item.cvs-converting .cvs-converting-note {
+  color: #646970;
+}
+
+.cvs-panel p {
+  margin: 6px 0;
+}
+
+.cvs-panel-title {
+  display: block;
+}
+
+.cvs-panel-warning {
+  color: #b32d2e;
+}
+
+@media screen and (max-width: 782px) {
+  .cvs-panel {
+    left: 16px;
+    max-width: none;
+  }
+}
+
+/* Welcome screen: the compression question stands out, its two answers as large options. */
+.cvs-welcome-question {
+  border-left: 4px solid #2271b1;
+}
+
+.cvs-welcome-choice {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.cvs-welcome-option {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cvs-welcome-option:has(input:checked) {
+  border-color: #2271b1;
+  background: #f0f6fc;
+}
+
+.cvs-welcome-option .cvs-muted {
+  display: block;
+  margin: 4px 0 0 24px;
+}
+
+.cvs-welcome-sub label,
+.cvs-welcome fieldset label {
+  display: inline-block;
+  margin: 4px 0;
+}
+
+.cvs-welcome-indent {
+  margin-left: 24px !important;
+}
+
+.cvs-compressed-info {
+  display: inline-block;
+  margin-right: 6px;
+}
